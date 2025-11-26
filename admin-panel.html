@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración | Level-Up</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="assets/img/LogoTienda-SinFondo.png" type="image/x-icon">
+</head>
+<body>
+
+    <div class="admin-layout">
+        
+        <aside class="admin-sidebar">
+            <div class="sidebar-header">
+                <h3>Level-Up<span> ADMINI</span></h3>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#" class="active" onclick="mostrarSeccion('dashboard')"><i class="fa-solid fa-chart-line"></i> Resumen</a></li>
+                    <li><a href="#" onclick="mostrarSeccion('productos')"><i class="fa-solid fa-box-open"></i> Productos</a></li>
+                    <li><a href="#" onclick="mostrarSeccion('usuarios')"><i class="fa-solid fa-users"></i> Usuarios</a></li>
+                    <li><a href="#" onclick="mostrarSeccion('pedidos')"><i class="fa-solid fa-truck-fast"></i> Pedidos</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Salir / Ir a Tienda</a>
+            </div>
+        </aside>
+
+        <main class="admin-content">
+            
+            <header class="admin-header">
+                <h2>Panel de Control</h2>
+                <div class="admin-user-profile">
+                    <span>Administrador</span>
+                    <div class="avatar-admin"><i class="fa-solid fa-user-tie"></i></div>
+                </div>
+            </header>
+
+            <section id="dashboard" class="admin-section active-section">
+                <div class="kpi-grid">
+                    <div class="kpi-card">
+                        <h3>Usuarios</h3>
+                        <p class="numero">1,250</p>
+                        <i class="fa-solid fa-users icon-kpi"></i>
+                    </div>
+                    <div class="kpi-card">
+                        <h3>Ventas Mes</h3>
+                        <p class="numero">$4.5M</p>
+                        <i class="fa-solid fa-money-bill-wave icon-kpi"></i>
+                    </div>
+                    <div class="kpi-card">
+                        <h3>Pedidos Pendientes</h3>
+                        <p class="numero">12</p>
+                        <i class="fa-solid fa-box icon-kpi"></i>
+                    </div>
+                </div>
+            </section>
+
+            <section id="productos" class="admin-section" style="display: none;">
+                <div class="section-header-flex">
+                    <h3>Inventario de Productos</h3>
+                </div>
+
+                <div class="add-product-form">
+                    <h4><i class="fa-solid fa-plus-circle"></i> Nuevo Producto</h4>
+                    <form id="form-nuevo-producto">
+                        <div class="form-row">
+                            <input type="text" placeholder="Nombre del Producto" required>
+                            <input type="number" placeholder="Precio ($)" required>
+                        </div>
+                        <div class="form-row">
+                            <select>
+                                <option>Categoría...</option>
+                                <option>Notebooks</option>
+                                <option>Periféricos</option>
+                                <option>Componentes</option>
+                            </select>
+                            <input type="text" placeholder="URL de la imagen (https://...)" required>
+                        </div>
+                        <button type="submit" class="btn-admin">Guardar Producto</button>
+                    </form>
+                </div>
+
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Producto</th>
+                            <th>Categoría</th>
+                            <th>Precio</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-productos-body">
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="usuarios" class="admin-section" style="display: none;">
+                <h3>Usuarios Registrados</h3>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Email</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-usuarios-body">
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="pedidos" class="admin-section" style="display: none;">
+                <h3>Pedidos Recientes</h3>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th># Orden</th>
+                            <th>Cliente</th>
+                            <th>Fecha</th>
+                            <th>Total</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-pedidos-body">
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+    </div>
+
+    <script>
+        function mostrarSeccion(id) {
+            document.querySelectorAll('.admin-section').forEach(sec => sec.style.display = 'none');
+            document.getElementById(id).style.display = 'block';
+            
+            document.querySelectorAll('.sidebar-nav a').forEach(link => link.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+        }
+
+        
+        const usuarios = [
+            { id: 1, nombre: "Juan Pérez", email: "juan@gmail.com", estado: "Activo" },
+            { id: 2, nombre: "Maria Silva", email: "maria@hotmail.com", estado: "Activo" },
+            { id: 3, nombre: "Carlos Ruiz", email: "carlos@empresa.cl", estado: "Pendiente" }
+        ];
+
+        const pedidos = [
+            { id: "#ORD-001", cliente: "Juan Pérez", fecha: "24/11/2025", total: "$150.000", estado: "Enviado" },
+            { id: "#ORD-002", cliente: "Ana López", fecha: "25/11/2025", total: "$45.990", estado: "Pendiente" },
+            { id: "#ORD-003", cliente: "Pedro Gil", fecha: "26/11/2025", total: "$890.000", estado: "Procesando" }
+        ];
+
+        const productos = [
+            { id: 101, nombre: "Laptop Gamer Pro", cat: "Notebooks", precio: "$960.000" },
+            { id: 102, nombre: "Mouse RGB", cat: "Periféricos", precio: "$25.000" }
+        ];
+
+
+        function cargarTablas() {
+            const tbodyUser = document.getElementById('tabla-usuarios-body');
+            usuarios.forEach(u => {
+                tbodyUser.innerHTML += `<tr><td>${u.id}</td><td>${u.nombre}</td><td>${u.email}</td><td><span class="tag-status">${u.estado}</span></td></tr>`;
+            });
+
+            const tbodyPedidos = document.getElementById('tabla-pedidos-body');
+            pedidos.forEach(p => {
+                let colorEstado = p.estado === 'Enviado' ? '#4EA495' : '#ff9900';
+                tbodyPedidos.innerHTML += `
+                    <tr>
+                        <td><b>${p.id}</b></td>
+                        <td>${p.cliente}</td>
+                        <td>${p.fecha}</td>
+                        <td>${p.total}</td>
+                        <td><span style="color:${colorEstado}; font-weight:bold;">${p.estado}</span></td>
+                    </tr>`;
+            });
+
+            renderizarProductos();
+        }
+
+        function renderizarProductos() {
+            const tbodyProd = document.getElementById('tabla-productos-body');
+            tbodyProd.innerHTML = '';
+            productos.forEach(p => {
+                tbodyProd.innerHTML += `
+                    <tr>
+                        <td>${p.id}</td>
+                        <td>${p.nombre}</td>
+                        <td>${p.cat}</td>
+                        <td>${p.precio}</td>
+                        <td><button class="btn-delete"><i class="fa-solid fa-trash"></i></button></td>
+                    </tr>`;
+            });
+        }
+
+        document.getElementById('form-nuevo-producto').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const inputs = this.querySelectorAll('input, select');
+            
+            const nuevoProd = {
+                id: 100 + productos.length + 1,
+                nombre: inputs[0].value,
+                precio: "$" + inputs[1].value,
+                cat: inputs[2].value
+            };
+
+            productos.push(nuevoProd);
+            renderizarProductos();
+            this.reset();
+            alert("Producto agregado correctamente");
+        });
+
+        document.addEventListener('DOMContentLoaded', cargarTablas);
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Envíos y Entregas | Level-Up Store</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header-principal">
+    
+    <div class="logo-container">
+        <a href="index.html">
+            <img src="assets/img/LogoTienda-SinFondo.png" alt="Logo Level-Up" class="mi-logo">
+        </a>
+    </div>
+
+    <div class="buscador-container">
+        <form action="#" method="GET" class="search-box">
+            <input type="text" placeholder="Buscar productos...">
+            <button type="submit">
+    <i class="fa-solid fa-magnifying-glass"></i>
+</button>
+        </form>
+    </div>
+
+    <div class="acciones-usuario">
+        
+        <div class="dropdown">
+            <button class="dropbtn">
+    <i class="fa-solid fa-user"></i> Mi Cuenta <i class="fa-solid fa-caret-down"></i>
+</button>
+            <div class="dropdown-content">
+                <a href="login.html">Iniciar Sesión</a>
+                <a href="register.html">Registrarse</a>
+                <a href="#">Mis Pedidos</a>
+            </div>
+        </div>
+
+        <div class="carrito-container">
+            <a href="carrito.html" class="btn-carrito">
+    <i class="fa-solid fa-cart-shopping"></i> <span class="contador">0</span>
+</a>
+        </div>
+    </div>
+
+</header>
+
+<nav class="navbar-secundaria">
+    <ul class="menu-categorias">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+        <li><a href="servicio-tecnico.html">Servicio Técnico</a></li>
+        <li><a href="envios.html">Envíos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+    <main>
+
+        <section class="page-header-envios">
+            <h1>Envíos y Entregas</h1>
+            <p>Todo lo que necesitas saber sobre cómo llega tu compra a casa.</p>
+        </section>
+
+        <section class="proceso-envio">
+            <h2 class="titulo-centro">¿Cómo funciona?</h2>
+            
+            <div class="steps-container">
+                <div class="step-item">
+                    <div class="step-icon">
+                        <i class="fa-solid fa-mouse-pointer"></i>
+                    </div>
+                    <h3>1. Compra</h3>
+                    <p>Eliges tus productos y confirmas el pago.</p>
+                </div>
+                
+                <div class="step-arrow"><i class="fa-solid fa-angle-right"></i></div>
+
+                <div class="step-item">
+                    <div class="step-icon">
+                        <i class="fa-solid fa-box-open"></i>
+                    </div>
+                    <h3>2. Preparación</h3>
+                    <p>Armamos tu paquete con protección extra.</p>
+                </div>
+
+                <div class="step-arrow"><i class="fa-solid fa-angle-right"></i></div>
+
+                <div class="step-item">
+                    <div class="step-icon">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3>3. Envío</h3>
+                    <p>Lo entregamos al courier (BlueExpress/Starken).</p>
+                </div>
+
+                <div class="step-arrow"><i class="fa-solid fa-angle-right"></i></div>
+
+                <div class="step-item">
+                    <div class="step-icon">
+                        <i class="fa-solid fa-house-chimney-user"></i>
+                    </div>
+                    <h3>4. Recibes</h3>
+                    <p>¡A disfrutar tu nueva tecnología!</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="reglas-envio">
+            <div class="reglas-grid">
+                
+                <div class="regla-card">
+                    <div class="icon-header"><i class="fa-regular fa-clock"></i></div>
+                    <h3>Plazos de Entrega</h3>
+                    <ul>
+                        <li><strong>Región Metropolitana:</strong> 24 a 48 horas hábiles.</li>
+                        <li><strong>Otras Regiones:</strong> 2 a 5 días hábiles.</li>
+                        <li><strong>Zonas Extremas:</strong> Hasta 10 días hábiles.</li>
+                    </ul>
+                </div>
+
+                <div class="regla-card">
+                    <div class="icon-header"><i class="fa-solid fa-coins"></i></div>
+                    <h3>Costos de Despacho</h3>
+                    <ul>
+                        <li><strong>RM:</strong> $3.990 fijo.</li>
+                        <li><strong>Regiones:</strong> Se calcula al pagar según peso.</li>
+                        <li><strong>Envío GRATIS:</strong> En compras sobre $100.000.</li>
+                    </ul>
+                </div>
+
+                <div class="regla-card">
+                    <div class="icon-header"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <h3>Cobertura</h3>
+                    <p>Enviamos a <strong>todo Chile continental</strong> a través de nuestros partners logísticos.</p>
+                    <p class="nota-chica">* No realizamos envíos a casillas postales.</p>
+                </div>
+
+                <div class="regla-card">
+                    <div class="icon-header"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <h3>¿Nadie en casa?</h3>
+                    <p>El courier realizará hasta <strong>2 intentos</strong> de entrega. Si fallan, el paquete volverá a nuestra bodega y deberás pagar un nuevo envío.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="rastreo-section">
+            <div class="rastreo-box">
+                <h2><i class="fa-solid fa-satellite-dish"></i> Rastrea tu Pedido</h2>
+                <p>Ingresa tu número de orden (ej: #ORD-1234) para ver dónde está.</p>
+                
+                <form class="form-rastreo" onsubmit="event.preventDefault(); alert('Funcionalidad simulada: Tu pedido está en camino 🚚');">
+                    <input type="text" placeholder="Número de Orden" required>
+                    <button type="submit">Buscar</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+<footer class="footer-principal" id="contacto">
+    
+    <div class="footer-container">
+        
+        <div class="footer-col">
+            <h3>Level-Up Store</h3>
+            <p>Tu tienda gamer de confianza con los mejores precios y la mejor atención al cliente. Ofrecemos productos de calidad y servicio técnico especializado.</p>
+            <div class="redes-sociales">
+    <a href="#">
+        <i class="fa-brands fa-facebook"></i> Facebook
+    </a>
+    
+    <a href="#">
+        <i class="fa-brands fa-instagram"></i> Instagram
+    </a>
+    
+    <a href="#">
+        <i class="fa-brands fa-twitter"></i> Twitter
+    </a>
+</div>
+        </div>
+
+        <div class="footer-col">
+            <h3>Explorar</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Catálogo Completo</a></li>
+                <li><a href="ofertas.html">Ofertas del Mes</a></li>
+                <li><a href="blog.html">Blog de Tecnología</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Soporte</h3>
+            <ul>
+                <li><a href="#">Centro de Ayuda</a></li>
+                <li><a href="#">Rastrea tu pedido</a></li>
+                <li><a href="#">Cambios y Devoluciones</a></li>
+                <li><a href="servicio-tecnico.html">Servicio Técnico</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+    <h3>Contacto</h3>
+    
+    <p>
+        <i class="fa-solid fa-location-dot fa-fw"></i> 
+        Antonio Varas 666, Santiago, Chile
+    </p>
+    
+    <p>
+        <i class="fa-solid fa-phone fa-fw"></i> 
+        +56 9 7526 0485
+    </p>
+    
+    <p>
+        <i class="fa-solid fa-envelope fa-fw"></i> 
+        contacto@levelup.com
+    </p>
+    
+    <p>
+        <i class="fa-solid fa-clock fa-fw"></i> 
+        Lun - Vie: 9:00 - 18:00
+    </p>
+</div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2024 Level-Up Store. Todos los derechos reservados.</p>
+    </div>
+
+</footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

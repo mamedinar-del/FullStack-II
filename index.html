@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level-Up | Gaming a tu hogar</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="assets/img/LogoTienda-SinFondo.png" type="image/x-icon">
+</head>
+<body>
+
+<header class="header-principal">
+    
+    <div class="logo-container">
+        <a href="index.html">
+            <img src="assets/img/LogoTienda-SinFondo.png" alt="Logo Level-Up" class="mi-logo">
+        </a>
+    </div>
+
+    <div class="buscador-container">
+        <form action="#" method="GET" class="search-box">
+            <input type="text" placeholder="Buscar productos...">
+            <button type="submit">
+    <i class="fa-solid fa-magnifying-glass"></i>
+</button>
+        </form>
+    </div>
+
+    <div class="acciones-usuario">
+        
+        <div class="dropdown">
+            <button class="dropbtn">
+    <i class="fa-solid fa-user"></i> Mi Cuenta <i class="fa-solid fa-caret-down"></i>
+</button>
+            <div class="dropdown-content">
+                <a href="login.html">Iniciar Sesión</a>
+                <a href="register.html">Registrarse</a>
+                <a href="#">Mis Pedidos</a>
+            </div>
+        </div>
+
+        <div class="carrito-container">
+            <a href="carrito.html" class="btn-carrito">
+    <i class="fa-solid fa-cart-shopping"></i> <span class="contador">0</span>
+</a>
+        </div>
+    </div>
+
+</header>
+
+<nav class="navbar-secundaria">
+    <ul class="menu-categorias">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+        <li><a href="servicio-tecnico.html">Servicio Técnico</a></li>
+        <li><a href="envios.html">Envíos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+    <main>
+<section class="hero-carousel">
+    <div class="carousel-track" id="track">
+        
+        <div class="carousel-slide">
+            <img src="https://picsum.photos/id/1015/1200/500" alt="Oferta de Temporada">
+            <div class="carousel-caption">
+                <h2>¡Ofertas de Verano!</h2>
+                <p>Hasta 50% de descuento en seleccionados.</p>
+                <button>Ver Ofertas</button>
+            </div>
+        </div>
+
+        <div class="carousel-slide">
+            <img src="https://picsum.photos/id/1035/1200/500" alt="Nueva Colección">
+            <div class="carousel-caption">
+                <h2>Nueva Colección 2024</h2>
+                <p>Descubre lo último en tendencias.</p>
+                <button>Explorar</button>
+            </div>
+        </div>
+
+        <div class="carousel-slide">
+            <img src="https://picsum.photos/id/1060/1200/500" alt="Envío Gratis">
+            <div class="carousel-caption">
+                <h2>Envíos Gratis</h2>
+                <p>En compras superiores a $50.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="carousel-btn btn-prev" id="prevBtn">&#10094;</button>
+    <button class="carousel-btn btn-next" id="nextBtn">&#10095;</button>
+</section>
+
+<section class="seccion-productos">
+    <h2 class="titulo-seccion">Lo Más Vendido</h2>
+    
+    <div class="grid-productos">
+
+        <article class="card-producto">
+            <div class="contenedor-img">
+                <img src="https://picsum.photos/id/1/300/300" alt="Producto 1">
+                <span class="badge-oferta">-20%</span> </div>
+            <div class="info-producto">
+                <h3>Laptop Developer Pro</h3>
+                <p class="descripcion">Potencia para programar sin límites.</p>
+                <div class="precio-container">
+                    <span class="precio-anterior">$1200</span>
+                    <span class="precio-actual">$960</span>
+                </div>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+        </article>
+
+        <article class="card-producto">
+            <div class="contenedor-img">
+                <img src="https://picsum.photos/id/119/300/300" alt="Producto 2">
+            </div>
+            <div class="info-producto">
+                <h3>Escritorio Minimalista</h3>
+                <p class="descripcion">Madera y metal, estilo industrial.</p>
+                <div class="precio-container">
+                    <span class="precio-actual">$150</span>
+                </div>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+        </article>
+
+        <article class="card-producto">
+            <div class="contenedor-img">
+                <img src="https://picsum.photos/id/250/300/300" alt="Producto 3">
+                <span class="badge-nuevo">Nuevo</span>
+            </div>
+            <div class="info-producto">
+                <h3>Cámara 4K Ultra</h3>
+                <p class="descripcion">Captura cada detalle.</p>
+                <div class="precio-container">
+                    <span class="precio-actual">$850</span>
+                </div>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+        </article>
+
+        <article class="card-producto">
+            <div class="contenedor-img">
+                <img src="https://picsum.photos/id/366/300/300" alt="Producto 4">
+            </div>
+            <div class="info-producto">
+                <h3>Taza Térmica</h3>
+                <p class="descripcion">Mantiene tu café caliente por 6h.</p>
+                <div class="precio-container">
+                    <span class="precio-actual">$25</span>
+                </div>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section class="seccion-servicio-tecnico">
+    <div class="contenido-servicio">
+        <div class="columna-texto">
+            <h2>Servicio Técnico Especializado</h2>
+            <p>¿Problemas con tus dispositivos? Nuestro equipo de expertos está listo para ayudarte con reparaciones rápidas y confiables.</p>
+            <a href="servicio-tecnico.html" class="btn-servicio">Agenda tu Revisión</a>
+        </div>
+
+        <div class="columna-imagen">
+            <img src="https://picsum.photos/id/20/600/400" alt="Taller de reparación electrónica">
+        </div>
+    </div>
+</section>
+
+<section class="seccion-newsletter">
+    <div class="contenido-newsletter">
+        <h2>¡No te pierdas ninguna oferta!</h2>
+        <p>Suscríbete y obtén un <strong>10% de descuento</strong> en tu primera compra.</p>
+        
+        <form class="form-newsletter">
+            <input type="email" placeholder="Ingresa tu correo electrónico" required>
+            <button type="submit">Suscribirme</button>
+        </form>
+    </div>
+</section>
+
+<section class="seccion-beneficios">
+    <div class="beneficio-item">
+        <div class="icono">
+            <i class="fa-solid fa-truck-fast"></i>
+        </div>
+        <h3>Envíos a todo el país</h3>
+        <p>Recíbelo en la puerta de tu casa.</p>
+    </div>
+    
+    <div class="beneficio-item">
+        <div class="icono">
+            <i class="fa-solid fa-credit-card"></i>
+        </div>
+        <h3>Pago Seguro</h3>
+        <p>Transacciones 100% protegidas.</p>
+    </div>
+
+    <div class="beneficio-item">
+        <div class="icono">
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <h3>Garantía Total</h3>
+        <p>6 meses de garantía en todo.</p>
+    </div>
+
+    <div class="beneficio-item">
+        <div class="icono">
+            <i class="fa-solid fa-headset"></i>
+        </div>
+        <h3>Soporte 24/7</h3>
+        <p>Expertos listos para ayudarte.</p>
+    </div>
+</section>
+
+<footer class="footer-principal" id="contacto">
+    
+    <div class="footer-container">
+        
+        <div class="footer-col">
+            <h3>Level-Up Store</h3>
+            <p>Tu tienda gamer de confianza con los mejores precios y la mejor atención al cliente. Ofrecemos productos de calidad y servicio técnico especializado.</p>
+            <div class="redes-sociales">
+    <a href="#">
+        <i class="fa-brands fa-facebook"></i> Facebook
+    </a>
+    
+    <a href="#">
+        <i class="fa-brands fa-instagram"></i> Instagram
+    </a>
+    
+    <a href="#">
+        <i class="fa-brands fa-twitter"></i> Twitter
+    </a>
+</div>
+        </div>
+
+        <div class="footer-col">
+            <h3>Explorar</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Catálogo Completo</a></li>
+                <li><a href="ofertas.html">Ofertas del Mes</a></li>
+                <li><a href="blog.html">Blog de Tecnología</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Soporte</h3>
+            <ul>
+                <li><a href="#">Centro de Ayuda</a></li>
+                <li><a href="#">Rastrea tu pedido</a></li>
+                <li><a href="#">Cambios y Devoluciones</a></li>
+                <li><a href="servicio-tecnico.html">Servicio Técnico</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+    <h3>Contacto</h3>
+    
+    <p>
+        <i class="fa-solid fa-location-dot fa-fw"></i> 
+        Antonio Varas 666, Santiago, Chile
+    </p>
+    
+    <p>
+        <i class="fa-solid fa-phone fa-fw"></i> 
+        +56 9 7526 0485
+    </p>
+    
+    <p>
+        <i class="fa-solid fa-envelope fa-fw"></i> 
+        contacto@levelup.com
+    </p>
+    
+    <p>
+        <i class="fa-solid fa-clock fa-fw"></i> 
+        Lun - Vie: 9:00 - 18:00
+    </p>
+</div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2024 Level-Up Store. Todos los derechos reservados.</p>
+    </div>
+
+</footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
