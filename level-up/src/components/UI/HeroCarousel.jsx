@@ -6,15 +6,15 @@ const HeroCarousel = () => {
     const slides = [
         {
             id: 1,
-            image: "src/assets/img/slide1 (1920 x 600 mm).svg",
+            image: "assets/img/slide1 (1920 x 600 mm).svg",
         },
         {
             id: 2,
-            image: "src/assets/img/slide2 (1920 x 600 mm).svg",
+            image: "assets/img/slide2 (1920 x 600 mm).svg",
         },
         {
             id: 3,
-            image: "src/assets/img/slide3 (1920 x 600 mm).svg",
+            image: "assets/img/slide3 (1920 x 600 mm).svg",
         }
     ];
 

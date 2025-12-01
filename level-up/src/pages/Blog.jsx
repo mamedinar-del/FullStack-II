@@ -5,7 +5,7 @@ const Blog = () => {
     const recentPosts = [
         {
             id: 1,
-            img: "https://picsum.photos/id/54/400/250",
+            img: "/assets/img/pic1.jpg",
             category: "PC Gaming",
             catClass: "pc",
             date: "Hace 2 horas",
@@ -14,16 +14,16 @@ const Blog = () => {
         },
         {
             id: 2,
-            img: "https://picsum.photos/id/90/400/250",
+            img: "/assets/img/pic2.jpg",
             category: "Review",
             catClass: "review",
             date: "Ayer",
-            title: 'Análisis: "Cyber-Fantasy VII"',
+            title: 'Análisis: "Final-Fantasy VII"',
             desc: "¿Vale la pena las 100 horas de juego? Probamos el RPG más esperado del año."
         },
         {
             id: 3,
-            img: "https://picsum.photos/id/160/400/250",
+            img: "/assets/img/pic3.jpg",
             category: "Mobile",
             catClass: "mobile",
             date: "24 Nov 2025",
@@ -32,7 +32,7 @@ const Blog = () => {
         },
         {
             id: 4,
-            img: "https://picsum.photos/id/250/400/250",
+            img: "/assets/img/pic4.jpg",
             category: "Streaming",
             catClass: "streaming",
             date: "20 Nov 2025",
@@ -41,7 +41,7 @@ const Blog = () => {
         },
         {
             id: 5,
-            img: "https://picsum.photos/id/366/400/250",
+            img: "/assets/img/pic5.jpg",
             category: "Retro",
             catClass: "retro",
             date: "18 Nov 2025",
@@ -50,7 +50,7 @@ const Blog = () => {
         },
         {
             id: 6,
-            img: "https://picsum.photos/id/445/400/250",
+            img: "/assets/img/pic6.jpg",
             category: "E-Sports",
             catClass: "esports",
             date: "15 Nov 2025",
@@ -70,7 +70,7 @@ const Blog = () => {
                 
                 <article className="blog-featured">
                     <div className="featured-img">
-                        <img src="https://picsum.photos/id/96/800/500" alt="Consola Nueva Generación" />
+                        <img src="/assets/img/pic-main.jpg" alt="Consola Nueva Generación" />
                         <span className="badge-cat">Consolas</span>
                     </div>
                     <div className="featured-content">
@@ -79,7 +79,7 @@ const Blog = () => {
                             <span><i className="fa-regular fa-user"></i> Admin</span>
                         </div>
                         <h2>La próxima generación de consolas: ¿Qué esperar para 2026?</h2>
-                        <p>Los rumores sobre la "Switch 2" y la "PS5 Pro" son cada vez más fuertes. Analizamos las patentes filtradas y lo que significan para el futuro del gaming portátil y de sobremesa.</p>
+                        <p>Los rumores sobre la sucesora de "Xbox Series X" y la "PS6" son cada vez más fuertes. Analizamos las patentes filtradas y lo que significan para el futuro del gaming portátil y de sobremesa.</p>
                         <Link to="#" className="btn-leer-mas">
                             Leer Artículo Completo <i className="fa-solid fa-arrow-right"></i>
                         </Link>

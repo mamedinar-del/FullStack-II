@@ -88,12 +88,6 @@ const Envios = () => {
                         <p className="nota-chica">* No realizamos envíos a casillas postales.</p>
                     </div>
 
-                    <div className="regla-card">
-                        <div className="icon-header"><i className="fa-solid fa-triangle-exclamation"></i></div>
-                        <h3>¿Nadie en casa?</h3>
-                        <p>El courier realizará hasta <strong>2 intentos</strong> de entrega. Si fallan, el paquete volverá a nuestra bodega y deberás pagar un nuevo envío.</p>
-                    </div>
-
                 </div>
             </section>
 
